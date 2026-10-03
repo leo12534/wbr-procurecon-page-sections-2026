@@ -1,0 +1,151 @@
+<div class="container-fluid d-none d-md-block hidden-rebrand">
+    <style>
+        .yn2-card {
+            position: relative;
+            overflow: hidden;
+            display: flex;
+            align-items: center;
+            border-radius: var(--event-br-global);
+            padding: 3rem 0 3rem 4%;
+        }
+
+        .yn2-deco {
+            position: absolute;
+            top: 0;
+            left: 0;
+            height: 100%;
+            width: auto;
+            max-width: 45%;
+        }
+
+        .yn2-circle {
+            position: absolute;
+            top: 50%;
+            right: -25%;
+            transform: translateY(-50%);
+            width: 75%;
+            aspect-ratio: 1;
+            border-radius: 50%;
+            background-color: var(--event-color-secondary);
+        }
+
+        .yn2-heading,
+        .yn2-scroller {
+            position: relative;
+            z-index: 1;
+        }
+
+        .yn2-heading {
+            width: 50%;
+            flex-shrink: 0;
+            text-align: right;
+            padding-right: 4%;
+        }
+
+        .yn2-heading h2 {
+            font-size: clamp(2.2rem, 4vw, 5rem) !important;
+            margin: 0;
+        }
+
+        .yn2-scroller {
+            flex: 1;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding-left: 8%;
+        }
+
+        .yn2-ticker {
+            width: 75%;
+            height: 360px;
+            overflow: hidden;
+            position: relative;
+            box-shadow: inset 40px 0 30px var(--event-color-secondary);
+        }
+
+        .yn2-ticker::before,
+        .yn2-ticker::after {
+            content: '';
+            position: absolute;
+            left: 0;
+            width: 100%;
+            height: 60px;
+            z-index: 1;
+        }
+
+        .yn2-ticker::before {
+            top: 0;
+            background: linear-gradient(to bottom, var(--event-color-secondary), transparent);
+        }
+
+        .yn2-ticker::after {
+            bottom: 0;
+            background: linear-gradient(to top, var(--event-color-secondary), transparent);
+        }
+
+        .yn2-ticker ul {
+            list-style: none;
+            padding: 0;
+            margin: 0;
+            animation: scrollUpOpt2 18s linear infinite;
+        }
+
+        .yn2-ticker li {
+            height: 120px;
+            display: flex;
+            align-items: center;
+        }
+
+        .yn2-ticker h3 {
+            font-size: clamp(1.8rem, 3.2vw, 4rem) !important;
+            margin: 0 !important;
+        }
+
+        @keyframes scrollUpOpt2 {
+            0%   { transform: translateY(0); }
+            18%  { transform: translateY(0); }
+            100% { transform: translateY(-70%); }
+        }
+    </style>
+    <div class="col-11 mx-auto px-0">
+        <div class="yn2-card" style="background-color: var(--event-color-primary);">
+            <svg class="yn2-deco" aria-hidden="true" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 398 411">
+                <path d="M94.3 63.1A205 205 0 0 0 5.7 10.8l-55 55a142 142 0 0 1 99.1 41.8 142 142 0 0 1 .4 200.7 142 142 0 0 1-200.7-.3 142 142 0 0 1-41.8-99.2l-55 55a205 205 0 0 0 52.3 88.6 205 205 0 0 0 290 .6 205 205 0 0 0-.6-289.9Z" fill="var(--event-color-secondary)"></path>
+                <path d="M100.4 663.6c-36.5 0-73-13.9-100.8-41.7A142 142 0 0 1-.8 421a142 142 0 0 1 200.8.4 142 142 0 0 1 41.7 100.8l55.4-55.4a205 205 0 0 0-52.7-89.9 205 205 0 0 0-289.8-.5 205 205 0 0 0 .5 289.8c26 26 57 43.5 89.9 52.7l55.4-55.4Z" fill="var(--event-color-tertiary)"></path>
+                <path d="M123 318a204 204 0 0 0-196.4 93.3 204 204 0 0 0 196.3-93.2Z" fill="var(--event-color-accent)"></path>
+            </svg>
+            <div class="yn2-circle" aria-hidden="true"></div>
+            <div class="yn2-heading">
+                <h2 class="text-uppercase font-primary font-weight-light text-color-tertiary">YOU NEED</h2>
+            </div>
+            <div class="yn2-scroller">
+                <div class="yn2-ticker">
+                    <ul>
+                        <!-- ============================================================
+                             TO UPDATE COPY: Edit items 1–7 only (the main list).
+                             The last 3 items are duplicates needed for the seamless loop
+                             — always keep them matching items 1, 2, and 3 exactly.
+
+                             Item 2 (ProcureCon) is the hero — it's centered in the circle
+                             at the start and end of each loop. Keep it in position 2.
+                             ============================================================ -->
+
+                        <!-- Main list: items 1–7 -->
+                        <li><h3 class="text-uppercase font-weight-light text-color-tertiary">Insights</h3></li>
+                        <li><h3 class="text-uppercase font-weight-bold text-color-tertiary">ProcureCon</h3></li>
+                        <li><h3 class="text-uppercase font-weight-light text-color-tertiary">Networking</h3></li>
+                        <li><h3 class="text-uppercase font-weight-light text-color-tertiary">Inspiration</h3></li>
+                        <li><h3 class="text-uppercase font-weight-light text-color-tertiary">Connections</h3></li>
+                        <li><h3 class="text-uppercase font-weight-light text-color-tertiary">Knowledge</h3></li>
+                        <li><h3 class="text-uppercase font-weight-light text-color-tertiary">Solutions</h3></li>
+
+                        <!-- Duplicates: must match items 1, 2, 3 above -->
+                        <li><h3 class="text-uppercase font-weight-light text-color-tertiary">Insights</h3></li>
+                        <li><h3 class="text-uppercase font-weight-bold text-color-tertiary">ProcureCon</h3></li>
+                        <li><h3 class="text-uppercase font-weight-light text-color-tertiary">Networking</h3></li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
