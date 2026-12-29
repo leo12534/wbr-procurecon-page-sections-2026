@@ -1,4 +1,4 @@
-# wbr-procurecon-rebrand-2026
+# wbr-procurecon-page-sections-2026
 
 The 2026 rebrand of WBR's ProcureCon event sites: a new base template, redesigned page sections, a generator for event listings, and the sponsorship opportunities page rolled out across six ProcureCon events.
 
